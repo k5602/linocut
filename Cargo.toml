@@ -10,7 +10,7 @@ repository = "https://github.com/k5602/linocut"
 documentation = "https://docs.rs/linocut"
 keywords = ["open-graph", "og-image", "static-site", "ssg", "zola"]
 categories = ["command-line-utilities", "graphics", "web-programming"]
-exclude = [".github/", "AGENTS.md"]
+exclude = [".github/", "AGENTS.md", "dist-workspace.toml"]
 
 [dependencies]
 blake3 = "1.8"
@@ -36,3 +36,8 @@ strip = "symbols"
 lto = "fat"
 panic = "abort"
 codegen-units = 1
+
+# The profile that 'dist' will build with
+[profile.dist]
+inherits = "release"
+lto = "thin"
