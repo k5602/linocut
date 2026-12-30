@@ -23,8 +23,8 @@ Zero Python, zero Node, zero headless browser.
 ## Quick start
 
 ```bash
-# Install from source
-cargo install --path .
+# Install from crates.io
+cargo install linocut
 
 # Detect Zola / Hugo / Astro and scaffold linocut.toml
 linocut init
