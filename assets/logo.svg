@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="140" viewBox="0 0 560 140" role="img" aria-label="linocut logo">
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="8" y="8" width="544" height="124" rx="16"/>
+    </clipPath>
+  </defs>
+  <rect x="8" y="8" width="544" height="124" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <rect x="8" y="8" width="544" height="5" fill="#58a6ff" clip-path="url(#card-clip)"/>
+  <!-- Carved linoleum block mark -->
+  <g transform="translate(34, 27)">
+    <rect x="0" y="0" width="88" height="88" rx="12" fill="#161b22" stroke="#58a6ff" stroke-width="2.5"/>
+    <!-- Relief-carved L stamp -->
+    <path d="M24 20 H38 V58 H66 V72 H24 Z" fill="#e6edf3"/>
+    <!-- Gouge lines evoking relief printmaking -->
+    <path d="M48 22 L66 22 M48 31 L66 31 M48 40 L60 40" stroke="#3fb950" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Corner registration ticks -->
+    <path d="M8 14 V8 H14 M74 8 H80 V14 M8 74 V80 H14 M74 80 H80 V74" stroke="#8b949e" stroke-width="1.5" fill="none"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="148" y="76" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="48" font-weight="800" fill="#e6edf3" letter-spacing="-1">linocut</text>
+  <text x="150" y="106" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="400" fill="#8b949e" letter-spacing="1.1">DETERMINISTIC OG CARDS FOR STATIC SITES</text>
+</svg>
