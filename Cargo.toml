@@ -5,6 +5,12 @@ edition = "2024"
 rust-version = "1.91"
 description = "Single-binary Open Graph share card generator for static site generators"
 license = "BSD-3-Clause"
+readme = "README.md"
+repository = "https://github.com/k5602/linocut"
+documentation = "https://docs.rs/linocut"
+keywords = ["open-graph", "og-image", "static-site", "ssg", "zola"]
+categories = ["command-line-utilities", "graphics", "web-programming"]
+exclude = [".github/", "AGENTS.md"]
 
 [dependencies]
 blake3 = "1.8"
