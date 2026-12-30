@@ -4,12 +4,12 @@
 
 ## Requirements
 
-- Rust `1.91` or newer (edition 2024).
+- Rust `1.95` or newer (edition 2024).
 - A C compiler for `libwebp-sys` (pulled in statically by `takumi-raster`).
 
 ## Dependency & MSRV policy
 
-- `takumi` is intentionally pinned to `=2.23.2` to preserve the `1.91` MSRV (`takumi 2.25.0` requires `rustc 1.101`). Do not bump it without an explicit MSRV decision.
+- `takumi` is intentionally pinned to `=2.23.2` to preserve the `1.95` MSRV (`takumi-core 0.40.1` declares `1.91` but uses `1.95` `if let` guards; `takumi 2.24+` requires `rustc 1.101`). Do not bump it without an explicit MSRV decision.
 - Do not add system-font auto-discovery, fonts must remain explicitly configured so builds stay deterministic across macOS, Linux, and Windows.
 - Do not embed HTML templates into the binary. Visual defaults belong in declarative TOML (`Theme`) compiled directly into `takumi` nodes.
 
