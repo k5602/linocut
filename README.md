@@ -103,4 +103,4 @@ LLMs has been used on tests hardening , some micro optimizations and Assets/Docu
 
 ## License
 
-Licensed under the [BSD-3-Clause](Cargo.toml) license.
+Licensed under the [BSD-3-Clause](LICENSE) license.
